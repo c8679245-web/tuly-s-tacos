@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuly&#39;s Tacos · Your neighborhood table since day one.</title>
+<meta name="description" content="Your neighborhood table since day one. Restaurant in Tulsa OK">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF6F0;--ink:#22201C;--accent:#B4552D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{padding:28px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:22px}
+nav a{margin-left:22px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;opacity:.75}
+nav a:hover{opacity:1}
+.hero{padding:90px 24px 70px;text-align:center;background:radial-gradient(620px 320px at 50% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent)}
+h1{font-family:'Fraunces',serif;font-size:clamp(40px,7vw,72px);line-height:1.05;font-weight:700}
+.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:600;color:var(--accent)}
+.tag{margin-top:18px;font-size:19px;opacity:.82;max-width:560px;margin-left:auto;margin-right:auto}
+.ctas{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1.5px solid var(--accent);color:var(--accent)}
+section{padding:64px 24px}
+section.wrap{padding-left:24px;padding-right:24px}
+h2{font-family:'Fraunces',serif;font-size:clamp(28px,4vw,40px);margin-top:8px}
+.about p{max-width:640px;margin-top:16px;font-size:17px;opacity:.85}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:32px}
+.item{background:color-mix(in srgb,#ffffff 70%,var(--bg));border-radius:16px;padding:22px;border:1px solid rgba(128,128,128,.15)}
+.item h3{font-size:17px;display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.item .price{color:var(--accent);white-space:nowrap}
+.item p{font-size:14px;opacity:.7;margin-top:6px}
+.strip{background:var(--accent);color:#fff;text-align:center;padding:56px 24px}
+.strip h2{color:#fff}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:32px}
+.hours li{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(128,128,128,.35);padding:10px 0;font-size:15px;list-style:none}
+.map iframe{width:100%;height:280px;border:0;border-radius:16px}
+footer{padding:40px 24px;text-align:center;font-size:13px;opacity:.65}
+footer a{color:inherit}
+@media(max-width:720px){.split{grid-template-columns:1fr}header nav a{margin-left:14px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="logo">Tuly&#39;s Tacos</div>
+  <nav><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+</header>
+
+<div class="hero">
+  <span class="kicker">Restaurant · Tulsa OK</span>
+  <h1>Tuly&#39;s Tacos</h1>
+  <p class="tag">Your neighborhood table since day one.</p>
+  <div class="ctas">
+    <a class="btn primary" href="#menu">View Menu</a>
+    
+  </div>
+</div>
+
+<section class="about wrap">
+  <span class="kicker">Our Story</span>
+  <h2>Welcome to Tuly&#39;s Tacos</h2>
+  <p>At Tuly&#39;s Tacos we cook the way families have for generations: fresh ingredients, slow techniques, and recipes worth gathering around. Whether it&#39;s a weeknight dinner or a weekend celebration, every table gets our full attention.</p>
+</section>
+
+<section id="menu" class="wrap">
+  <span class="kicker">Menu</span>
+  <h2>Eat &amp; Drink</h2>
+  <div class="menu-grid">
+    
+    <div class="item">
+      <h3>Margherita Pizza<span class="price">$14</span></h3>
+      <p>San Marzano tomatoes, fresh mozzarella, basil</p>
+    </div>
+    
+    <div class="item">
+      <h3>Braised Short Rib<span class="price">$26</span></h3>
+      <p>Slow-cooked 8 hours, root vegetables, red wine jus</p>
+    </div>
+    
+    <div class="item">
+      <h3>Truffle Mushroom Risotto<span class="price">$19</span></h3>
+      <p>Arborio rice, wild mushrooms, parmesan</p>
+    </div>
+    
+    <div class="item">
+      <h3>House Caesar Salad<span class="price">$11</span></h3>
+      <p>Crisp romaine, sourdough croutons, aged pecorino</p>
+    </div>
+    
+    <div class="item">
+      <h3>Seared Salmon<span class="price">$24</span></h3>
+      <p>Lemon butter sauce, seasonal greens</p>
+    </div>
+    
+    <div class="item">
+      <h3>Tiramisu della Casa<span class="price">$9</span></h3>
+      <p>Espresso-soaked ladyfingers, mascarpone cream</p>
+    </div>
+    
+  </div>
+</section>
+
+<section id="visit" class="strip">
+  <h2>Visit Us</h2>
+  <p style="margin-top:10px">419 S Boulder Ave, Tulsa, OK 74103</p>
+  
+</section>
+
+<section class="wrap">
+  <div class="split">
+    <div>
+      <span class="kicker">Hours</span>
+      <ul class="hours" style="margin-top:16px">
+        <li><span>Mon – Thu</span><span>11:00 AM – 9:00 PM</span></li><li><span>Fri – Sat</span><span>11:00 AM – 11:00 PM</span></li><li><span>Sunday</span><span>Brunch 10:00 AM – 3:00 PM</span></li>
+      </ul>
+    </div>
+    <div class="map">
+      <iframe src="https://www.google.com/maps?q=419%20S%20Boulder%20Ave%2C%20Tulsa%2C%20OK%2074103&output=embed" loading="lazy" title="Map"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Tuly&#39;s Tacos · Site crafted by <a href="mailto:">Website Developer</a></footer>
+</body>
+</html>
